@@ -1,0 +1,19 @@
+[project]
+name = "geospatial"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Phoenix Sheppard",email = "phoenixsheppard28@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi (>=0.119.0,<0.120.0)",
+    "uvicorn (>=0.37.0,<0.38.0)",
+    "planet (>=3.1.2,<4.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
